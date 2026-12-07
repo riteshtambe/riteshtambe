@@ -51,4 +51,5 @@
 
 <!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=riteshtambe&show_icons=true&locale=en" alt="riteshtambe" /></p> -->
 ### 📊 GitHub Streak
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=riteshtambe&theme=monokai&short_numbers=true&border=EB5454" alt="GitHub Streak" /></a>
+<a href="DenverCoder1/github-readme-streak-stats@v1.8.2"><img src="https://streak-stats.demolab.com?user=riteshtambe&theme=monokai&short_numbers=true&border=EB5454" alt="GitHub Streak" /></a>
+
