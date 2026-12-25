@@ -43,31 +43,10 @@
 ![github contribution grid snake animation](https://raw.githubusercontent.com/StarDev913/StarDev913/output/snake.svg#gh-light-mode-only)
 
 ### 📊 GitHub Analytics
+[![riteshtambe's GitHub Stats](https://www.githubstats.tech/api/card?username=riteshtambe&theme=synthwave-neon&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shyboy1044&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=shyboy1044&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div> -->
-
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=riteshtambe&show_icons=true&locale=en" alt="riteshtambe" /></p> -->
 ### 📊 GitHub Streak
 <a href="DenverCoder1/github-readme-streak-stats@v1.8.2"><img src="https://streak-stats.demolab.com?user=riteshtambe&theme=monokai&short_numbers=true&border=EB5454" alt="GitHub Streak" /></a>
 
-<!-- #### Top Repositories -->
-<!-- <a href="YOUR_GITHUB_LINK">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=clip-forge&theme=buefy" />
-</a>
-<a href="YOUR_GITHUB_LINK">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=anuraghazra.github.io&theme=buefy" />
-</a>
 
-<br />
-<br />
-
-<a href="https://twitter.com/anuraghazru">
-  <img align="right" alt="Anurag Hazra | Twitter" width="21px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/twitter.svg" />
-</a>
-<a href="https://codesandbox.io/u/anuraghazra">
-  <img align="right" alt="Anurag Hazra | CodeSandbox" width="20px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/codesandbox.svg" />
-</a> -->
 
