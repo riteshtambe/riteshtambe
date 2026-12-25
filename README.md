@@ -53,9 +53,9 @@
 ### 📊 GitHub Streak
 <a href="DenverCoder1/github-readme-streak-stats@v1.8.2"><img src="https://streak-stats.demolab.com?user=riteshtambe&theme=monokai&short_numbers=true&border=EB5454" alt="GitHub Streak" /></a>
 
-#### Top Repositories
-<a href="YOUR_GITHUB_LINK">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats&theme=buefy" />
+<!-- #### Top Repositories -->
+<!-- <a href="YOUR_GITHUB_LINK">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=clip-forge&theme=buefy" />
 </a>
 <a href="YOUR_GITHUB_LINK">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=anuraghazra.github.io&theme=buefy" />
@@ -69,5 +69,5 @@
 </a>
 <a href="https://codesandbox.io/u/anuraghazra">
   <img align="right" alt="Anurag Hazra | CodeSandbox" width="20px" src="https://raw.githubusercontent.com/anuraghazra/anuraghazra/master/assets/codesandbox.svg" />
-</a>
+</a> -->
 
